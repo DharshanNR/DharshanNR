@@ -27,7 +27,7 @@ I specialize in **BigQuery, Apache Airflow, Python and  SQL**, and I’m passion
 
 
 ### 💬 Let’s Connect  
-[💼 LinkedIn](https://www.linkedin.com/in/dharshan-n-r-5373601b7/) • [📧 Email](mailto:dharshannrgowda@gmailcom)
+[💼 LinkedIn](https://www.linkedin.com/in/dharshan-n-r-5373601b7/) • [📧 Email](mailto:dharshannrgowda@gmail.com)
 
 ---
 
