@@ -1,16 +1,34 @@
-## Hi there 👋
+# Hi there, I'm Dharshan 👋  
 
-<!--
-**DharshanNR/DharshanNR** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🚀 **Data Engineer | Cloud Data Pipelines | GenAI Enthusiast**
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🧠 About Me  
+
+I'm a **Data Engineer** with 2 years of hands-on experience designing, building, and optimizing **cloud-native data pipelines** on **Google Cloud Platform (GCP)**.  
+I specialize in **BigQuery, Apache Airflow, Python and  SQL**, and I’m passionate about building **robust, modular, and scalable data architectures**.
+
+
+---
+
+### 🧰 Tech Stack  
+
+**Languages:** Python, SQL  
+**Cloud:** Google Cloud Platform (BigQuery, GCS, Cloud Composer)  
+**Orchestration:** Apache Airflow  
+**Data Modeling:** Medallion Architecture, Star/Snowflake Schema  
+**Tools:** Git, Docker, dbt, Looker Studio  
+**Certifications:**  
+- ☁️ Google Cloud Associate Cloud Engineer  
+- 🧮 Google Cloud Professional Data Engineer  
+- ❄️ Snowflake SnowPro Core  
+
+
+
+### 💬 Let’s Connect  
+[💼 LinkedIn](https://www.linkedin.com/in/dharshan-n-r-5373601b7/) • [📧 Email](mailto:dharshannrgowda@gmailcom)
+
+---
+
+
